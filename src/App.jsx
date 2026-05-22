@@ -4,6 +4,7 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import FloatingCallButton from './components/FloatingCallButton'
 import ScrollToTop from './components/ScrollToTop'
+import CanonicalURL from './components/CanonicalURL'
 
 const Home = lazy(() => import('./pages/Home'))
 const Services = lazy(() => import('./pages/Services'))
@@ -27,6 +28,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <CanonicalURL />
       <Header />
       <main>
         <Suspense fallback={<Spinner />}>

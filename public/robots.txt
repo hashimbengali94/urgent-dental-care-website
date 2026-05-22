@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://urgentdentalcare.com/sitemap.xml
+Sitemap: https://urgentdentalcare.us/sitemap.xml
