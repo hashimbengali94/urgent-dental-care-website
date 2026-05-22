@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://urgentdentalcare.com/sitemap.xml
